@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" role="img" aria-label="Projects: ChatSoRegex, a scraping orchestrator, a WhatsApp bot with CRM, and prescription transcription">
+  <defs>
+    <linearGradient id="fondo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2b2420"/>
+      <stop offset="1" stop-color="#3b2a22"/>
+    </linearGradient>
+    <linearGradient id="tarjeta" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a2c25"/>
+      <stop offset="1" stop-color="#2f241f"/>
+    </linearGradient>
+    <radialGradient id="luz" cx="0.85" cy="0.1" r="0.6">
+      <stop offset="0" stop-color="#f4a900" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#d9692b" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="marco"><rect width="900" height="520" rx="18"/></clipPath>
+    <path id="hoja" d="M0,-11 C5,-9 9,-3 8,3 C7,8 3,11 0,13 C-3,11 -7,8 -8,3 C-9,-3 -5,-9 0,-11 Z M0,-11 L0,17"/>
+    <style>
+      .titulo { font: 700 21px Georgia, 'Times New Roman', serif; fill: #f4a900; }
+      .texto  { font: 400 14.5px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #e6d3bb; }
+      .tag    { font: 600 12px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #2b2420; }
+      .num    { font: 700 12px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #c1666b; letter-spacing: 2px; }
+      .icono  { fill: none; stroke: #f4a900; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+      .caja   { fill: url(#tarjeta); stroke: #5a3423; stroke-width: 1.5; }
+      .borde  { fill: none; stroke: #f4a900; stroke-width: 2; opacity: 0; animation: brillo 12s ease-in-out infinite; }
+      .entra  { animation: entrar .9s ease-out both; }
+      .hoja   { animation: caer linear infinite; opacity: 0; }
+      .linea  { stroke: #c1666b; stroke-width: 2; fill: none; stroke-dasharray: 6 6; animation: fluir 2.5s linear infinite; opacity: .55; }
+      @keyframes entrar { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+      @keyframes brillo { 0%, 30%, 100% { opacity: 0; } 8%, 20% { opacity: .9; } }
+      @keyframes fluir  { to { stroke-dashoffset: -24; } }
+      @keyframes caer {
+        0%   { transform: translate(0px, -30px) rotate(0deg); opacity: 0; }
+        8%   { opacity: .9; }
+        50%  { transform: translate(24px, 260px) rotate(170deg); }
+        90%  { opacity: .8; }
+        100% { transform: translate(-10px, 550px) rotate(340deg); opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#marco)">
+    <rect width="900" height="520" fill="url(#fondo)"/>
+    <rect width="900" height="520" fill="url(#luz)"/>
+
+    <!-- Línea de flujo que une las tarjetas -->
+    <path class="linea" d="M450,40 L450,480"/>
+    <path class="linea" d="M40,260 L860,260"/>
+
+    <!-- 1 · ChatSoRegex -->
+    <g class="entra" style="animation-delay:.1s">
+      <rect class="caja" x="24" y="24" width="414" height="220" rx="14"/>
+      <rect class="borde" x="24" y="24" width="414" height="220" rx="14" style="animation-delay:0s"/>
+      <g transform="translate(50,52)" class="icono">
+        <path d="M2,4 h26 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-14 l-8,7 v-7 h-4 a4,4 0 0 1 -4,-4 v-14 a4,4 0 0 1 4,-4 z"/>
+        <path d="M9,15 h14" stroke-dasharray="3 3"/>
+      </g>
+      <text x="96" y="62" class="num">01</text>
+      <text x="96" y="84" class="titulo">ChatSoRegex</text>
+      <text class="texto">
+        <tspan x="50" y="122">A real-time chat where suppliers, clients and</tspan>
+        <tspan x="50" y="143">doctors talk about a quote. It hides phone</tspan>
+        <tspan x="50" y="164">numbers, emails and links as they're typed,</tspan>
+        <tspan x="50" y="185">so clients stay on the platform.</tspan>
+      </text>
+      <g transform="translate(50,206)">
+        <rect width="62" height="22" rx="11" fill="#f4a900"/><text x="31" y="15" text-anchor="middle" class="tag">NestJS</text>
+        <rect x="70" width="62" height="22" rx="11" fill="#d9692b"/><text x="101" y="15" text-anchor="middle" class="tag">Next.js</text>
+        <rect x="140" width="78" height="22" rx="11" fill="#c1666b"/><text x="179" y="15" text-anchor="middle" class="tag">Socket.IO</text>
+      </g>
+    </g>
+
+    <!-- 2 · Scraping orchestrator -->
+    <g class="entra" style="animation-delay:.35s">
+      <rect class="caja" x="462" y="24" width="414" height="220" rx="14"/>
+      <rect class="borde" x="462" y="24" width="414" height="220" rx="14" style="animation-delay:3s"/>
+      <g transform="translate(488,52)" class="icono">
+        <circle cx="16" cy="16" r="14"/>
+        <path d="M2,16 h28 M16,2 c-6,8 -6,20 0,28 M16,2 c6,8 6,20 0,28"/>
+      </g>
+      <text x="534" y="62" class="num">02</text>
+      <text x="534" y="84" class="titulo">Scraping orchestrator</text>
+      <text class="texto">
+        <tspan x="488" y="122">Keeps product prices up to date by scraping</tspan>
+        <tspan x="488" y="143">many sites in parallel. If too many of them</tspan>
+        <tspan x="488" y="164">start failing at once, it pauses itself</tspan>
+        <tspan x="488" y="185">instead of making things worse.</tspan>
+      </text>
+      <g transform="translate(488,206)">
+        <rect width="62" height="22" rx="11" fill="#f4a900"/><text x="31" y="15" text-anchor="middle" class="tag">NestJS</text>
+        <rect x="70" width="80" height="22" rx="11" fill="#d9692b"/><text x="110" y="15" text-anchor="middle" class="tag">Playwright</text>
+      </g>
+    </g>
+
+    <!-- 3 · WhatsApp bot + CRM -->
+    <g class="entra" style="animation-delay:.6s">
+      <rect class="caja" x="24" y="276" width="414" height="220" rx="14"/>
+      <rect class="borde" x="24" y="276" width="414" height="220" rx="14" style="animation-delay:6s"/>
+      <g transform="translate(50,304)" class="icono">
+        <rect x="7" y="0" width="18" height="32" rx="4"/>
+        <path d="M13,27 h6"/>
+        <circle cx="16" cy="12" r="4"/>
+      </g>
+      <text x="96" y="314" class="num">03</text>
+      <text x="96" y="336" class="titulo">WhatsApp bot + CRM</text>
+      <text class="texto">
+        <tspan x="50" y="374">Built entirely in n8n for a hearing-aid shop.</tspan>
+        <tspan x="50" y="395">It works out what the customer wants, hands</tspan>
+        <tspan x="50" y="416">the chat to a person when it should, and saves</tspan>
+        <tspan x="50" y="437">every conversation to a CRM.</tspan>
+      </text>
+      <g transform="translate(50,458)">
+        <rect width="48" height="22" rx="11" fill="#f4a900"/><text x="24" y="15" text-anchor="middle" class="tag">n8n</text>
+        <rect x="56" width="64" height="22" rx="11" fill="#d9692b"/><text x="88" y="15" text-anchor="middle" class="tag">Gemini</text>
+        <rect x="128" width="88" height="22" rx="11" fill="#c1666b"/><text x="172" y="15" text-anchor="middle" class="tag">PostgreSQL</text>
+        <rect x="224" width="56" height="22" rx="11" fill="#d4b896"/><text x="252" y="15" text-anchor="middle" class="tag">Redis</text>
+      </g>
+    </g>
+
+    <!-- 4 · Prescription transcription -->
+    <g class="entra" style="animation-delay:.85s">
+      <rect class="caja" x="462" y="276" width="414" height="220" rx="14"/>
+      <rect class="borde" x="462" y="276" width="414" height="220" rx="14" style="animation-delay:9s"/>
+      <g transform="translate(488,304)" class="icono">
+        <path d="M5,0 h16 l7,7 v25 h-23 z"/>
+        <path d="M10,13 h12 M10,19 h12"/>
+        <rect x="10" y="24" width="9" height="4" fill="#f4a900"/>
+      </g>
+      <text x="534" y="314" class="num">04</text>
+      <text x="534" y="336" class="titulo">Prescription transcription</text>
+      <text class="texto">
+        <tspan x="488" y="374">Send it a photo or PDF of a prescription and</tspan>
+        <tspan x="488" y="395">get back the data as JSON, plus a copy with</tspan>
+        <tspan x="488" y="416">names, ID numbers, logos and signatures</tspan>
+        <tspan x="488" y="437">blacked out.</tspan>
+      </text>
+      <g transform="translate(488,458)">
+        <rect width="48" height="22" rx="11" fill="#f4a900"/><text x="24" y="15" text-anchor="middle" class="tag">n8n</text>
+        <rect x="56" width="104" height="22" rx="11" fill="#d9692b"/><text x="108" y="15" text-anchor="middle" class="tag">Google Vision</text>
+        <rect x="168" width="80" height="22" rx="11" fill="#c1666b"/><text x="208" y="15" text-anchor="middle" class="tag">Cloud DLP</text>
+      </g>
+    </g>
+
+    <!-- Hojas -->
+    <g transform="translate(445,0)"><g class="hoja" style="animation-duration:14s;animation-delay:1s"><use href="#hoja" fill="#d9692b"/></g></g>
+    <g transform="translate(860,0)"><g class="hoja" style="animation-duration:17s;animation-delay:5s"><use href="#hoja" fill="#f4a900" transform="scale(.8)"/></g></g>
+    <g transform="translate(20,0)"><g class="hoja" style="animation-duration:16s;animation-delay:9s"><use href="#hoja" fill="#c1666b" transform="scale(.7)"/></g></g>
+  </g>
+</svg>

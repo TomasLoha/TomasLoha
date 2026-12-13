@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240" role="img" aria-label="Tomas Loha · Automation Developer &amp; Backend | n8n, NestJS, IA">
+  <defs>
+    <linearGradient id="cielo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2b2420"/>
+      <stop offset="0.6" stop-color="#3b2a22"/>
+      <stop offset="1" stop-color="#5a3423"/>
+    </linearGradient>
+    <radialGradient id="sol" cx="0.82" cy="0.38" r="0.45">
+      <stop offset="0" stop-color="#f4a900" stop-opacity="0.55"/>
+      <stop offset="0.45" stop-color="#d9692b" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#d9692b" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="marco"><rect width="900" height="240" rx="18"/></clipPath>
+    <path id="hoja" d="M0,-11 C5,-9 9,-3 8,3 C7,8 3,11 0,13 C-3,11 -7,8 -8,3 C-9,-3 -5,-9 0,-11 Z M0,-11 L0,17"/>
+    <style>
+      .t1 { font: 700 46px Georgia, 'Times New Roman', serif; fill: #f4a900; letter-spacing: 1px; }
+      .t2 { font: 500 19px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #d4b896; }
+      .t3 { font: 400 13px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #c1666b; letter-spacing: 3px; }
+      .linea { stroke: #c1666b; stroke-width: 2; fill: none; stroke-dasharray: 6 6; animation: fluir 2.5s linear infinite; opacity: .8; }
+      .nodo { fill: #2b2420; stroke: #f4a900; stroke-width: 2; }
+      .hoja use { stroke: rgba(0,0,0,.25); stroke-width: .8; }
+      .hoja { animation: caer linear infinite; opacity: 0; }
+      @keyframes caer {
+        0%   { transform: translate(0px, -30px) rotate(0deg); opacity: 0; }
+        8%   { opacity: .95; }
+        50%  { transform: translate(28px, 115px) rotate(170deg); }
+        90%  { opacity: .9; }
+        100% { transform: translate(-12px, 275px) rotate(340deg); opacity: 0; }
+      }
+      @keyframes fluir { to { stroke-dashoffset: -24; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#marco)">
+    <rect width="900" height="240" fill="url(#cielo)"/>
+    <rect width="900" height="240" fill="url(#sol)"/>
+
+    <!-- Flujo tipo n8n: la firma del perfil -->
+    <path class="linea" d="M60,200 C150,200 160,170 250,170 S360,200 450,200 S560,170 650,170 S760,200 840,200"/>
+    <circle class="nodo" cx="60" cy="200" r="7"/>
+    <circle class="nodo" cx="250" cy="170" r="7"/>
+    <circle class="nodo" cx="450" cy="200" r="7"/>
+    <circle class="nodo" cx="650" cy="170" r="7"/>
+    <circle class="nodo" cx="840" cy="200" r="7"/>
+
+    <!-- Texto -->
+    <text x="60" y="78" class="t3">AUTOMATION · BACKEND · AI</text>
+    <text x="60" y="126" class="t1">Tomas Loha</text>
+    <text x="60" y="158" class="t2">Automation Developer &amp; Backend  |  n8n, NestJS, IA</text>
+
+    <!-- Hojas que caen -->
+    <g transform="translate(520,0)"><g class="hoja" style="animation-duration:9s;animation-delay:0s"><use href="#hoja" fill="#d9692b"/></g></g>
+    <g transform="translate(600,0)"><g class="hoja" style="animation-duration:11s;animation-delay:2s"><use href="#hoja" fill="#f4a900" transform="scale(.8)"/></g></g>
+    <g transform="translate(680,0)"><g class="hoja" style="animation-duration:8s;animation-delay:4s"><use href="#hoja" fill="#c1666b" transform="scale(1.1)"/></g></g>
+    <g transform="translate(760,0)"><g class="hoja" style="animation-duration:10s;animation-delay:1s"><use href="#hoja" fill="#d9692b" transform="scale(.7)"/></g></g>
+    <g transform="translate(830,0)"><g class="hoja" style="animation-duration:12s;animation-delay:5s"><use href="#hoja" fill="#a8551f"/></g></g>
+    <g transform="translate(440,0)"><g class="hoja" style="animation-duration:13s;animation-delay:6s"><use href="#hoja" fill="#f4a900" transform="scale(.6)"/></g></g>
+    <g transform="translate(720,0)"><g class="hoja" style="animation-duration:9.5s;animation-delay:7s"><use href="#hoja" fill="#c1666b" transform="scale(.9)"/></g></g>
+    <g transform="translate(870,0)"><g class="hoja" style="animation-duration:10.5s;animation-delay:3s"><use href="#hoja" fill="#f4a900" transform="scale(.75)"/></g></g>
+    <g transform="translate(560,0)"><g class="hoja" style="animation-duration:14s;animation-delay:8s"><use href="#hoja" fill="#a8551f" transform="scale(.65)"/></g></g>
+  </g>
+</svg>

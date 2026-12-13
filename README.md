@@ -1,69 +1,69 @@
-# 👋 Hola, soy TomasLoha | Desarrollador Backend & Automatización, 您好
-
-## 🚀 Sobre mí
-Desarrollador Backend con formación como **Técnico en Programación**, especializado en la construcción de **APIs, sistemas escalables y automatización con IA**. 
-
-Tengo experiencia en entornos startup diseñando, desarrollando y llevando a producción soluciones reales, incluyendo sistemas conversacionales y automatización de procesos.
-Prueba
---- pruebas
-
-## 🛠️ Stack Tecnológico
-
-### ⚙️ Backend
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/SpringBoot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-
-### 🤖 Automatización e IA
-![n8n](https://img.shields.io/badge/n8n-FF6C37?style=for-the-badge&logo=n8n&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-
-### 🗄️ Bases de Datos & Persistencia
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-
-### 🔐 Seguridad
-![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=jsonwebtokens)
-![Spring Security](https://img.shields.io/badge/SpringSecurity-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
-
-### 🧰 Herramientas
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=for-the-badge)
-
----
-
-## 📊 Telemetría y Validación de Actividad
-[cite_start]Validación cuantitativa del flujo de desarrollo mediante estadísticas en tiempo real[cite: 43, 235].
-
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=TomasLoha&show_icons=true&theme=tokyonight&count_private=true" alt="Estadísticas de desarrollo de TomasLoha" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=TomasLoha&theme=tokyonight" alt="Consistencia de codificación de TomasLoha" />
+  <img src="./assets/banner.svg" width="100%" alt="Tomas Loha · Automation Developer & Backend | n8n, NestJS, IA" />
 </p>
 
----
-
-## 📂 Proyectos de Excelencia (Pinned)
-[cite_start]Vitrina de soluciones técnicas que demuestran dominio en el ecosistema n8n[cite: 148, 317].
-
-1.  [cite_start]**Desarrollo de Custom Nodes:** Extensiones programáticas para n8n utilizando el framework declarativo de Node.js[cite: 157, 176].
-2.  [cite_start]**Arquitectura HA n8n:** Despliegue descentralizado con nodos Workers y brokers de Redis[cite: 158, 176].
-3.  [cite_start]**Implementación Agéntica:** Flujos de trabajo con memoria persistente y nodos de herramientas (Tool Nodes)[cite: 161, 176].
-
----
-
-## 🌐 Conectividad Humana y Automatización
-[cite_start]Integración de feeds dinámicos para reducir la percepción de automatización sintética[cite: 92, 315].
-
-### ✍️ Publicaciones Técnicas (RSS)
-* *Explorando el despliegue de agentes autónomos en n8n.*
-
-
----
+<p align="center"><i>Desarrollo automatizaciones y backend desde Mendoza, Argentina.</i></p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=TomasLoha&color=blueviolet&style=flat-square&label=VISITAS+AL+PERFIL" alt="Contador de tráfico" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&duration=3500&pause=900&color=F4A900&center=true&vCenter=true&width=620&lines=Automation+lead+at+RTS;n8n+%C2%B7+NestJS+%C2%B7+AI+agents;Based+in+Mendoza%2C+Argentina" alt="Automation lead at RTS · n8n · NestJS · AI agents · Based in Mendoza, Argentina" />
+</p>
+
+Hi, I'm Tomas. I lead the automation department at [RTS](https://www.linkedin.com/company/rts-sistemas/), a company that builds software for the medical sector. I joined as an intern in June 2025, moved to developer a few months later, and now run automation projects. Most days I'm in n8n wiring up WhatsApp bots, scrapers and AI agents, or in NestJS writing the backend behind them.
+
+## Some things I've built at RTS
+
+<p align="center">
+  <img src="./assets/projects.svg" width="100%" alt="ChatSoRegex: a real-time chat for suppliers, clients and doctors that hides phone numbers, emails and links as they're typed. Scraping orchestrator: keeps prices up to date by scraping many sites in parallel and pauses itself when too many fail. WhatsApp bot + CRM: built in n8n for a hearing-aid shop, hands chats to a person when needed and saves every conversation to a CRM. Prescription transcription: turns a photo or PDF of a prescription into JSON plus a copy with sensitive data blacked out." />
+</p>
+
+The repos are private, so there's nothing to click here. The CRM was built as a team.
+
+Outside of building, I handle Google Cloud accounts and services for my area, work closely with marketing and logistics, and usually have an intern working with me.
+
+## What I use
+
+<p>
+  <img src="https://img.shields.io/badge/n8n-d9692b?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
+  <img src="https://img.shields.io/badge/Custom_Nodes-c1666b?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n Custom Nodes" />
+  <img src="https://img.shields.io/badge/AI_Agents-f4a900?style=for-the-badge&logoColor=2b2420" alt="AI Agents" />
+  <img src="https://img.shields.io/badge/Claude-a8551f?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
+</p>
+
+<img src="https://skillicons.dev/icons?i=nestjs,nodejs,ts,java,spring,fastapi,python,nextjs&theme=dark" alt="NestJS, Node.js, TypeScript, Java, Spring Boot, FastAPI, Python, Next.js" />
+<br/>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,redis,gcp,docker,git&theme=dark" alt="PostgreSQL, MySQL, Redis, Google Cloud, Docker, Git" />
+
+I've also set up n8n in high-availability mode with workers and Redis, built agents with persistent memory, and worked with WebSockets, JWT and Spring Security. I learned backend with Java and Spring Boot, and these days I write mostly NestJS, with Python for scrapers that need to be fast. On the frontend I use Next.js now and then, mostly for interfaces like the chat.
+
+```mermaid
+flowchart LR
+    A([WhatsApp / Web]) --> B{{n8n}}
+    B --> C[AI agents]
+    B --> D[Scrapers]
+    C --> E[(NestJS backend)]
+    D --> E
+    E --> F[CRM & analytics]
+
+    classDef leaf fill:#2b2420,stroke:#f4a900,color:#d4b896,stroke-width:2px;
+    classDef core fill:#d9692b,stroke:#f4a900,color:#2b2420,stroke-width:2px;
+    class A,C,D,E,F leaf;
+    class B core;
+```
+
+<sub>How most of my projects fit together.</sub>
+
+## Background
+
+I studied programming at UTN (University Technician in Programming) and I'm now working on a degree in Computer Science at UNCUYO. I've worked in startup environments. Spanish is my first language, my English is at B2 and I'm going for C1 next year, and I know a little Chinese (HSK 1, 您好).
+
+I'm looking for a company where I can keep growing. I prefer remote, but I'm open to on-site work around Mendoza.
+
+<p align="center">
+  <img height="165" src="https://streak-stats.demolab.com/?user=TomasLoha&hide_border=true&background=2b2420&ring=f4a900&fire=d9692b&currStreakNum=d4b896&currStreakLabel=f4a900&sideNums=d4b896&sideLabels=d4b896&dates=c1666b&stroke=5a3423" alt="TomasLoha's GitHub streak" />
+</p>
+
+Find me on [LinkedIn](https://www.linkedin.com/in/tomas-loha/).
+
+<p align="center">
+  <img src="./assets/footer.svg" width="100%" alt="" />
 </p>

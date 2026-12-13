@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="110" viewBox="0 0 900 110" role="img" aria-label="Pie de página otoñal">
+  <defs>
+    <linearGradient id="suelo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3b2a22"/>
+      <stop offset="1" stop-color="#2b2420"/>
+    </linearGradient>
+    <radialGradient id="luz" cx="0.18" cy="0.2" r="0.5">
+      <stop offset="0" stop-color="#f4a900" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#d9692b" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="marco"><rect width="900" height="110" rx="18"/></clipPath>
+    <path id="hoja" d="M0,-11 C5,-9 9,-3 8,3 C7,8 3,11 0,13 C-3,11 -7,8 -8,3 C-9,-3 -5,-9 0,-11 Z M0,-11 L0,17"/>
+    <style>
+      .linea { stroke: #c1666b; stroke-width: 2; fill: none; stroke-dasharray: 6 6; animation: fluir 2.5s linear infinite; opacity: .8; }
+      .nodo { fill: #2b2420; stroke: #f4a900; stroke-width: 2; }
+      .fin { fill: #f4a900; }
+      .quieta use { stroke: rgba(0,0,0,.25); stroke-width: .8; }
+      .vaiven { animation: vaiven 4s ease-in-out infinite alternate; }
+      @keyframes fluir { to { stroke-dashoffset: -24; } }
+      @keyframes vaiven { from { transform: rotate(-8deg); } to { transform: rotate(8deg); } }
+    </style>
+  </defs>
+  <g clip-path="url(#marco)">
+    <rect width="900" height="110" fill="url(#suelo)"/>
+    <rect width="900" height="110" fill="url(#luz)"/>
+    <path class="linea" d="M60,40 C150,40 160,62 250,62 S360,40 450,40 S560,62 650,62 S760,40 840,40"/>
+    <circle class="nodo" cx="60" cy="40" r="7"/>
+    <circle class="nodo" cx="250" cy="62" r="7"/>
+    <circle class="nodo" cx="450" cy="40" r="7"/>
+    <circle class="nodo" cx="650" cy="62" r="7"/>
+    <circle class="fin" cx="840" cy="40" r="8"/>
+    <!-- Hojas que ya cayeron, apoyadas abajo -->
+    <g class="quieta">
+      <g transform="translate(110,92) rotate(70)"><g class="vaiven"><use href="#hoja" fill="#d9692b"/></g></g>
+      <g transform="translate(190,98) rotate(-40)"><use href="#hoja" fill="#f4a900" transform="scale(.8)"/></g>
+      <g transform="translate(330,94) rotate(110)"><g class="vaiven" style="animation-delay:1s"><use href="#hoja" fill="#c1666b"/></g></g>
+      <g transform="translate(410,99) rotate(20)"><use href="#hoja" fill="#a8551f" transform="scale(.7)"/></g>
+      <g transform="translate(540,93) rotate(-80)"><g class="vaiven" style="animation-delay:2s"><use href="#hoja" fill="#f4a900" transform="scale(.9)"/></g></g>
+      <g transform="translate(610,99) rotate(150)"><use href="#hoja" fill="#d9692b" transform="scale(.75)"/></g>
+      <g transform="translate(730,95) rotate(60)"><g class="vaiven" style="animation-delay:.5s"><use href="#hoja" fill="#c1666b" transform="scale(.85)"/></g></g>
+      <g transform="translate(810,98) rotate(-20)"><use href="#hoja" fill="#a8551f"/></g>
+    </g>
+  </g>
+</svg>
