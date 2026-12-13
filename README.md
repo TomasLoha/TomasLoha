@@ -1,3 +1,5 @@
+<p align="right"><b>English</b> | <a href="https://github.com/TomasLoha/TomasLoha/blob/main/README.es.md">Español</a></p>
+
 <p align="center">
   <img src="./assets/banner.svg" width="100%" alt="Tomas Loha · Automation Developer & Backend | n8n, NestJS, IA" />
 </p>
